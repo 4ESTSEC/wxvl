@@ -24507,5 +24507,14 @@
     "https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A": "漏洞复现 | 月子会所ERP管理云平台 GetData.ashx 存在SQL注入漏洞",
     "https://mp.weixin.qq.com/s/clRgo3gN3m7rNep2sLlIyw": "安卓root方案APatch SELinux_hide mmap ABI漏洞分析",
     "https://mp.weixin.qq.com/s/y7wJaISVJUtLF3iWkA9Xhw": "赛博安全狗：Tenda AC10U被曝严重漏洞CVE-2026-138091，远程绕过认证 (11.28)",
-    "https://mp.weixin.qq.com/s/Y-n2mtMWTVZEXVX0yV7fpQ": "CISA 警告 Danfoss 制冷控制器存在严重未修补的漏洞"
+    "https://mp.weixin.qq.com/s/Y-n2mtMWTVZEXVX0yV7fpQ": "CISA 警告 Danfoss 制冷控制器存在严重未修补的漏洞",
+    "https://mp.weixin.qq.com/s/EOegGZ0fFdLYPJOJCBJ9Ag": "「eBPF热补丁+AI Agent防护拆解：OpenAI与Cisco开源的Shirudo，不重启也能堵漏洞」",
+    "https://mp.weixin.qq.com/s/-ZdgBF0j_dH0V_bYuSmEjQ": "GeoServer 预认证RCE五步链深度分析（CVE-2026-120705，附PoC）",
+    "https://mp.weixin.qq.com/s/pq8-WABqMLsFfS3PUktZNw": "代码审计平台之基于diff的漏洞追踪",
+    "https://mp.weixin.qq.com/s/Cu4pAKOF35JJwa8usRXCyQ": "垃圾0day弱智0day没地方交？看这里！",
+    "https://mp.weixin.qq.com/s/oE8Hx6EhwseGIIdiSQWvVA": "AI代理权限继承缺失导致越权操作漏洞",
+    "https://mp.weixin.qq.com/s/bSNlKqeWXes3tE-13NAHWg": "Pentest Swarm AI：会自己动手验证漏洞的自主渗透测试集群",
+    "https://mp.weixin.qq.com/s/GKe2vbWx2dzZN3yfo1zlIg": "12 年前的 Linux 内核漏洞允许黑客无需密码接管服务器",
+    "https://mp.weixin.qq.com/s/19rzCaJFAE28uCvW3zzPSg": "Cacti 1.2.31 零日曝光：4 个 HTTP 请求拿下监控服务器，PoC 已公开且无补丁",
+    "https://mp.weixin.qq.com/s/s6r1KBo5Q1gItrsxqM0vGg": "漏洞复现 | 用友NC ncmsgservlet 存在反序列化RCE漏洞"
 }

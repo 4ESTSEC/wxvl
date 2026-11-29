@@ -24492,5 +24492,20 @@
     "https://mp.weixin.qq.com/s/2kOCMxbR_jnaqOFN-qMwZg": "11月27日漏洞：448条，OpenScape 满分、文件上传与 SSO 绕过",
     "https://mp.weixin.qq.com/s/NuED70FGZkCFwRomVEv-zA": "四个请求，从游客到 Shell：Cacti 未授权 RCE 深度分析（QVD-2026-117631·附PoC）",
     "https://mp.weixin.qq.com/s/bdrmFn0KgQCOzXBdmWzEcQ": "Fail2Install：把系统限制变成 Drupal 的预认证 RCE",
-    "https://mp.weixin.qq.com/s/GzTcylo5XZ_D8ZuAUEZxJQ": "Palo Alto Networks 警告：黑客利用了 Fragnesia 漏洞攻击了 PAN-OS 系统"
+    "https://mp.weixin.qq.com/s/GzTcylo5XZ_D8ZuAUEZxJQ": "Palo Alto Networks 警告：黑客利用了 Fragnesia 漏洞攻击了 PAN-OS 系统",
+    "https://mp.weixin.qq.com/s/9yA9GO8HCZ-eTn8vG16MRg": "把 Claude Code 变成漏洞猎手｜Claude-BugHunter 开源安全技能包详解",
+    "https://mp.weixin.qq.com/s/p4asi01-ZZLFEn76ymjQuA": "ZeroHunter｜AI 赋能代码安全审计，高效挖掘潜藏漏洞",
+    "https://mp.weixin.qq.com/s/oS0kvbZs9QJ7sCVVMDXuWA": "[工具推荐]AI 自主渗透测试系统.从一句话目标到可交付漏洞报告-白泽 BaiZe",
+    "https://mp.weixin.qq.com/s/Jf8jJ8qTbEbzAHS5zQkKkw": "仍有 880 万个 NGINX 服务可能面临严重的 NGINX2Root 漏洞风险",
+    "https://mp.weixin.qq.com/s/pCwGLTSkdbaHwbJCyK7pHw": "从资产踩点到 root RCE 一次 xx平台的完整打点思路分享",
+    "https://mp.weixin.qq.com/s/tZtko3R0xb_4bXewS4bOhg": "Cacti QVD-2026-117631 未授权 RCE 代码分析",
+    "https://mp.weixin.qq.com/s/9Y7UCnKhBQK3Nj0GjtnLPQ": "AI赋能SRC漏洞挖掘：告别古法手工，全面拥抱AI自动出洞",
+    "https://mp.weixin.qq.com/s/TDoH9vGBxnWIWuT6W13_Tg": "棱角社区攻防周报第 59 期｜vCenter 认证绕过漏洞遭在野利用",
+    "https://mp.weixin.qq.com/s/KsQOyQoJOx6W5JwygVMOAA": "Mattermost管理员身份伪装攻击: 一次点击即可实现远程代码执行",
+    "https://mp.weixin.qq.com/s/SbnW-Oh1TTtGCfhE1RQW9g": "macOS CVE-2026-112430：公开的 PoC 漏洞利用 authd 功能将任何本地帐户转换为 root 帐户",
+    "https://mp.weixin.qq.com/s/i_ByxtcQLSEDg9NvyvNZUA": "FastMCP OpenAPI 路径穿越到认证 SSRF 漏洞分析",
+    "https://mp.weixin.qq.com/s/pYtHxOcjrBOtlmW6Acm34A": "漏洞复现 | 月子会所ERP管理云平台 GetData.ashx 存在SQL注入漏洞",
+    "https://mp.weixin.qq.com/s/clRgo3gN3m7rNep2sLlIyw": "安卓root方案APatch SELinux_hide mmap ABI漏洞分析",
+    "https://mp.weixin.qq.com/s/y7wJaISVJUtLF3iWkA9Xhw": "赛博安全狗：Tenda AC10U被曝严重漏洞CVE-2026-138091，远程绕过认证 (11.28)",
+    "https://mp.weixin.qq.com/s/Y-n2mtMWTVZEXVX0yV7fpQ": "CISA 警告 Danfoss 制冷控制器存在严重未修补的漏洞"
 }
